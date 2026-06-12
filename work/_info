@@ -1,0 +1,82 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/balar_ku1rb7l/OneDrive/Documents/Quality_throught/Comparator/comparator_2bit
+T_opt
+Z1 !s110 1781016262
+V]c=B0lLPYP=P;L2FmNlN_1
+04 18 4 work comparator_2bit_tb fast 0
+=2-38d57a30ae5d-6a2826c6-148-24ec
+o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;10.6d;65
+vcomparator_1bit_tb
+!s110 1781016217
+!i10b 1
+!s100 8Dg_IG[1PlWDje^[9z>6a2
+IR8DV=I?Yb5R3k>gCA?c?12
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1781016188
+Z4 8comparator_2bit_tb.v
+Z5 Fcomparator_2bit_tb.v
+L0 5
+Z6 OL;L;10.6d;65
+r1
+!s85 0
+31
+!s108 1781016217.000000
+Z7 !s107 comparator_2bit.v|comparator_2bit_tb.v|
+Z8 !s90 -reportprogress|300|comparator_2bit_tb.v|
+!i113 0
+Z9 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+vcomparator_2bit
+R1
+!i10b 1
+!s100 P=o@e]zH:c7=f8h`AC>bo1
+IHM=4X66XTdWZfjMFE2[RP3
+R3
+R0
+w1781016026
+8comparator_2bit.v
+Fcomparator_2bit.v
+L0 1
+R6
+r1
+!s85 0
+31
+Z10 !s108 1781016261.000000
+R7
+R8
+!i113 0
+R9
+R2
+vcomparator_2bit_tb
+R1
+!i10b 1
+!s100 h@B;d]bXaO6AngiiJKQnj0
+I@Z@U`6Oi:?ESGEJ7<H1@O0
+R3
+R0
+w1781016258
+R4
+R5
+L0 5
+R6
+r1
+!s85 0
+31
+R10
+R7
+R8
+!i113 0
+R9
+R2
